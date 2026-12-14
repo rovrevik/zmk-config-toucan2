@@ -1,2 +1,3 @@
 .west-workspace/
 build/
+!build/keymap/*.svg
